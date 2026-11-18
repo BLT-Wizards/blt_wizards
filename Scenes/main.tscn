@@ -4,7 +4,7 @@
 [ext_resource type="Script" uid="uid://bcubaahus2e22" path="res://Scripts/main.gd" id="1_jjvhh"]
 [ext_resource type="Texture2D" uid="uid://d18qgma2dwrx8" path="res://Assets/Select outline.png" id="2_jjvhh"]
 [ext_resource type="Script" uid="uid://blveq2ukam12i" path="res://Scripts/tile_map_layer_2.gd" id="4_kry3j"]
-[ext_resource type="PackedScene" uid="uid://dawjc3ob0s2gd" path="res://Scenes/hand.tscn" id="5_kry3j"]
+[ext_resource type="PackedScene" uid="uid://dawjc3ob0s2gd" path="res://Scenes/Hand.tscn" id="5_kry3j"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_1bvp3"]
 texture = ExtResource("1_8gbba")
@@ -79,5 +79,31 @@ offset_right = 1374.0
 offset_bottom = 58.0
 text = "Attack Card"
 
+[node name="Button3" type="MenuButton" parent="." unique_id=861129612]
+offset_left = 1455.0
+offset_top = 23.0
+offset_right = 1935.0
+offset_bottom = 101.0
+text = "menu"
+
+[node name="continue" type="Button" parent="." unique_id=1620767598]
+visible = false
+offset_left = 1578.0
+offset_top = 128.0
+offset_right = 1819.0
+offset_bottom = 211.0
+text = "continue"
+
+[node name="quit" type="Button" parent="." unique_id=1788409994]
+visible = false
+offset_left = 1577.0
+offset_top = 211.0
+offset_right = 1815.0
+offset_bottom = 290.0
+text = "quit"
+
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
 [connection signal="pressed" from="Button2" to="." method="_on_button_2_pressed"]
+[connection signal="pressed" from="Button3" to="." method="_on_button_3_pressed"]
+[connection signal="pressed" from="continue" to="." method="_on_continue_pressed"]
+[connection signal="pressed" from="quit" to="." method="_on_quit_pressed"]
