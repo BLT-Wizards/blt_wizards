@@ -10,6 +10,7 @@ class_name Hand extends Node2D
 @onready var collision_shape: CollisionShape2D = $DebugShape
 
 var hand: Array = [] 
+var highlight_index: int = -1
 
 func add_card(card: Node2D):
 	hand.push_back(card)
@@ -43,13 +44,19 @@ func _update_card_transform(card: Node2D, angle_in_drag: float):
 	card.set_position(get_card_position(angle_in_drag))
 	card.set_rotation(deg_to_rad(angle_in_drag + 90))
 	
-func _handle_card_touched():
-	print("touched")
-	pass
+func _handle_card_touched(card: Node2D):
+	var card_index = hand.find(card)
+	if highlight_index < card_index:
+		highlight_index = card_index 
+	print("touched: " + card.card_name)
 	
-func _handle_card_untouched():
-	print("untouched")
-	pass
+func _handle_card_untouched(card: Node2D):
+	var card_index = hand.find(card)
+	if highlight_index == card_index:
+		hand[highlight_index].unhighlight()
+		highlight_index = -1
+	print("untouched: " + card.card_name)
+
 
 # Called when the node enters the scene tree for the first time.
 func _ready():
@@ -59,6 +66,8 @@ func _ready():
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(_delta: float):
 	
+	if highlight_index >= 0 && highlight_index < hand.size():
+		hand[highlight_index].highlight()
 	
 	
 	if (collision_shape.shape as CircleShape2D).radius != hand_radius:

@@ -10,3 +10,6 @@ script = ExtResource("1_s2bxn")
 card_name = "Attack Card"
 card_description = "Attack Damage 1"
 card_cost = 3
+
+[connection signal="mouse_entered" from="Card" to="." method="_on_card_mouse_entered"]
+[connection signal="mouse_exited" from="Card" to="." method="_on_card_mouse_exited"]

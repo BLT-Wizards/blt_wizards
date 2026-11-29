@@ -1,8 +1,8 @@
 @tool
 class_name Card extends Node2D
 
-signal mouse_entered
-signal mouse_exited
+signal mouse_entered(card: Card)
+signal mouse_exited(card: Card)
 
 @export var card_name: String = "Card Name"
 @export var card_description: String = "Card Description"
@@ -50,8 +50,8 @@ func _process(_delta):
 
 
 func _on_area_2d_mouse_entered():
-	mouse_entered.emit()
+	mouse_entered.emit(self)
 
 
 func _on_area_2d_mouse_exited():
-	mouse_exited.emit()
+	mouse_exited.emit(self)

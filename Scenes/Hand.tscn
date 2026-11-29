@@ -4,7 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://dh8wpoantmqjy" path="res://Scenes/Cards/attack_card.tscn" id="2_u7o8q"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_uhlfy"]
-radius = 1000.0
+radius = 500.0
 
 [node name="Hand" type="Node2D" unique_id=2078097161]
 script = ExtResource("1_f6hnx")

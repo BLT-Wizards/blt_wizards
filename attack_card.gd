@@ -1,7 +1,7 @@
 extends Node2D
 
-signal mouse_entered
-signal mouse_exited
+signal mouse_entered(card: Card)
+signal mouse_exited(card: Card)
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -12,10 +12,16 @@ func _ready() -> void:
 func _process(_delta: float) -> void:
 	pass
 
+func highlight():
+	$Card.highlight()
+	
+func unhighlight():
+	$Card.unhighlight()
 
-func _on_card_mouse_entered():
-	mouse_entered.emit()
 
 
-func _on_card_mouse_exited():
-	mouse_exited.emit()
+func _on_card_mouse_entered(card: Node2D):
+	mouse_entered.emit(card)
+
+func _on_card_mouse_exited(card: Node2D):
+	mouse_exited.emit(card)
