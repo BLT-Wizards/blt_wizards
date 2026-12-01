@@ -1,0 +1,83 @@
+[gd_scene format=3 uid="uid://cn540gkg55eyx"]
+
+[ext_resource type="Script" uid="uid://bc8yewmteaixr" path="res://Scripts/select_card.gd" id="1_2tolp"]
+[ext_resource type="Texture2D" uid="uid://c15he7el47ttu" path="res://Assets/CardAssets/Place holder Card select.png" id="2_4edac"]
+[ext_resource type="Texture2D" uid="uid://bctkajb6sws18" path="res://Assets/CardAssets/mana place holder select.png" id="3_it3b0"]
+[ext_resource type="FontFile" uid="uid://dp34iuje5w8r7" path="res://Assets/CardAssets/MemoryPro.ttf" id="4_4vtk4"]
+[ext_resource type="Texture2D" uid="uid://cnv3iw33obqfv" path="res://Assets/CardAssets/skull.png" id="5_gb8cs"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_uhlfy"]
+font = ExtResource("4_4vtk4")
+font_size = 35
+font_color = Color(0.012617188, 0.012617188, 0.012617188, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_8w181"]
+font = ExtResource("4_4vtk4")
+font_size = 52
+font_color = Color(0.012617188, 0.012617188, 0.012617188, 1)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8w181"]
+size = Vector2(320, 520)
+
+[sub_resource type="LabelSettings" id="LabelSettings_kaqet"]
+font = ExtResource("4_4vtk4")
+font_size = 32
+font_color = Color(0.012617188, 0.012617188, 0.012617188, 1)
+
+[node name="SelectCard" type="Node2D" unique_id=1001033951]
+script = ExtResource("1_2tolp")
+
+[node name="BaseSelectSprite" type="Sprite2D" parent="." unique_id=1399937713]
+texture = ExtResource("2_4edac")
+
+[node name="CostDisplay" type="Node2D" parent="." unique_id=1415060450]
+
+[node name="Sprite2D" type="Sprite2D" parent="CostDisplay" unique_id=681290491]
+position = Vector2(0, -245)
+texture = ExtResource("3_it3b0")
+
+[node name="CostDisplayLbl" type="Label" parent="CostDisplay" unique_id=622822628]
+offset_left = -15.0
+offset_top = -260.0
+offset_right = 15.0
+offset_bottom = -230.0
+text = "2"
+label_settings = SubResource("LabelSettings_uhlfy")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="SelectCardName" type="Node2D" parent="." unique_id=783226165]
+
+[node name="NameLbl" type="Label" parent="SelectCardName" unique_id=1712716794]
+offset_left = -140.0
+offset_top = -230.0
+offset_right = 140.0
+offset_bottom = -70.0
+text = "Card Name"
+label_settings = SubResource("LabelSettings_8w181")
+horizontal_alignment = 1
+vertical_alignment = 2
+
+[node name="SelectCardImage" type="Node2D" parent="." unique_id=52482247]
+
+[node name="SelectCardImageSprite" type="Sprite2D" parent="SelectCardImage" unique_id=257917476]
+position = Vector2(0, -165)
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("5_gb8cs")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=2031329608]
+position = Vector2(-140, -50)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1175285807]
+position = Vector2(140, 40)
+shape = SubResource("RectangleShape2D_8w181")
+
+[node name="CardDiscription" type="Label" parent="." unique_id=1176017750]
+offset_left = -140.0
+offset_top = -50.0
+offset_right = 140.0
+offset_bottom = 230.0
+text = "Card Description"
+label_settings = SubResource("LabelSettings_kaqet")
+horizontal_alignment = 1
+vertical_alignment = 1

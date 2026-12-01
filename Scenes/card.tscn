@@ -63,7 +63,7 @@ autowrap_mode = 1
 [node name="CardImage" type="Node2D" parent="." unique_id=1408036980]
 
 [node name="BaseCardImage" type="Sprite2D" parent="CardImage" unique_id=2112336667]
-position = Vector2(0, -164)
+position = Vector2(0, -165)
 scale = Vector2(0.2, 0.2)
 texture = ExtResource("5_mm04k")
 
