@@ -1,0 +1,78 @@
+[gd_scene format=3 uid="uid://cq35rhcjkoufh"]
+
+[ext_resource type="Texture2D" uid="uid://dqyfm3mtmio05" path="res://Assets/button.png" id="1_1ehe0"]
+[ext_resource type="FontFile" uid="uid://dp34iuje5w8r7" path="res://Assets/CardAssets/MemoryPro.ttf" id="2_ce3w2"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_uhlfy"]
+font = ExtResource("2_ce3w2")
+font_size = 36
+outline_size = 4
+outline_color = Color(0, 0.5294118, 0.75686276, 1)
+
+[node name="MainMenu" type="Control" unique_id=1512463222]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1457734167]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -129.0
+offset_top = -166.0
+offset_right = 129.0
+offset_bottom = 166.0
+grow_horizontal = 2
+grow_vertical = 2
+alignment = 1
+
+[node name="Button" type="Button" parent="VBoxContainer" unique_id=275557881]
+layout_mode = 2
+icon = ExtResource("1_1ehe0")
+
+[node name="Label" type="Label" parent="VBoxContainer/Button" unique_id=1380302126]
+layout_mode = 0
+offset_left = 10.0
+offset_top = 10.0
+offset_right = 248.0
+offset_bottom = 98.0
+text = "Start Game"
+label_settings = SubResource("LabelSettings_uhlfy")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Button2" type="Button" parent="VBoxContainer" unique_id=115148557]
+layout_mode = 2
+icon = ExtResource("1_1ehe0")
+
+[node name="Label" type="Label" parent="VBoxContainer/Button2" unique_id=478179885]
+layout_mode = 0
+offset_left = 10.0
+offset_top = 10.0
+offset_right = 248.0
+offset_bottom = 98.0
+text = "Options"
+label_settings = SubResource("LabelSettings_uhlfy")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Button3" type="Button" parent="VBoxContainer" unique_id=317074801]
+layout_mode = 2
+icon = ExtResource("1_1ehe0")
+
+[node name="Label" type="Label" parent="VBoxContainer/Button3" unique_id=1257381830]
+layout_mode = 0
+offset_left = 10.0
+offset_top = 10.0
+offset_right = 248.0
+offset_bottom = 98.0
+text = "Exit"
+label_settings = SubResource("LabelSettings_uhlfy")
+horizontal_alignment = 1
+vertical_alignment = 1

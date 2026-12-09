@@ -8,6 +8,7 @@ signal mouse_exited(card: Card)
 @export var card_description: String = "Card Description"
 @export var card_cost: int = 1
 @export var card_image: Sprite2D
+@export var clickable: bool = false;
 
 @onready var cost_lbl: Label = $CostDisplay/CostLbl
 @onready var name_lbl: Label = $CardName/NamLbl
@@ -51,7 +52,9 @@ func _process(_delta):
 
 func _on_area_2d_mouse_entered():
 	mouse_entered.emit(self)
+	highlight()
 
 
 func _on_area_2d_mouse_exited():
 	mouse_exited.emit(self)
+	unhighlight()

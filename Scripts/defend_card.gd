@@ -20,7 +20,9 @@ func unhighlight():
 
 func _on_card_mouse_entered(card: Card):
 	mouse_entered.emit(card)
+	highlight()
 
 
 func _on_card_mouse_exited(card: Card):
 	mouse_exited.emit(card)
+	unhighlight()
