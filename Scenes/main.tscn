@@ -81,3 +81,32 @@ grow_vertical = 2
 icon = ExtResource("6_21xkr")
 
 [connection signal="pressed" from="Deck" to="." method="_on_deck_pressed"]
+
+[node name="Button3" type="MenuButton" parent="." unique_id=861129612]
+offset_left = 1455.0
+offset_top = 23.0
+offset_right = 1935.0
+offset_bottom = 101.0
+text = "menu"
+
+[node name="continue" type="Button" parent="." unique_id=1620767598]
+visible = false
+offset_left = 1578.0
+offset_top = 128.0
+offset_right = 1819.0
+offset_bottom = 211.0
+text = "continue"
+
+[node name="quit" type="Button" parent="." unique_id=1788409994]
+visible = false
+offset_left = 1577.0
+offset_top = 211.0
+offset_right = 1815.0
+offset_bottom = 290.0
+text = "quit"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="Button2" to="." method="_on_button_2_pressed"]
+[connection signal="pressed" from="Button3" to="." method="_on_button_3_pressed"]
+[connection signal="pressed" from="continue" to="." method="_on_continue_pressed"]
+[connection signal="pressed" from="quit" to="." method="_on_quit_pressed"]
